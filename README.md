@@ -14,6 +14,15 @@
 
 ---
 
+
+> ### 🔥 Black Friday & Cyber Monday Deal — 50% OFF (Until Dec 10, 2026)
+> Get **Exploring Java Libraries: A Developer's Guide (Volume 2)** for **$10.00** (regularly $19.99) — advanced coverage of **200+ Java libraries** for Performance, Networking, Data Processing, and Architecture.
+>
+> * 👉 **[Buy on Leanpub ($10.00 — 50% OFF Auto-Applied)](https://leanpub.com/java-libraries-guide-2/c/BLACKFRIDAY50)**
+> * 👉 **[Buy on Gumroad ($10.00 — Code: `BLACKFRIDAY50`)](https://solisdynamics.gumroad.com/l/java-libraries-guide-2)**
+> * 🤝 *Want to share this guide? [Join the Affiliate Program (30% commission)](https://solisdynamics.gumroad.com/affiliates)*
+
+
 ### Real-World Java Code & Companion Resources
 
 Practical Java examples for **text processing, desktop GUI development, and accessibility**, designed for developers who want to move beyond theory.
